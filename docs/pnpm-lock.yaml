@@ -4431,7 +4431,7 @@ packages:
     resolution: {integrity: sha512-qJj60CXt7IU1Ffyc3NJMjh6EkuCFej46zUqJ4J7pqYlThyd9bO0XBTmcOIhSzZJVWfsLks0+nle/j538YAW9RQ==}
 
   tar@7.5.2:
-    resolution: {integrity: sha512-7NyxrTE4Anh8km8iEy7o0QYPs+0JKBTj5ZaqHg6B39erLg0qYXN3BijtShwbsNSvQ+LN75+KV+C4QR/f6Gwnpg==}
+    resolution: {integrity: sha512-e3P8HpX3iCD67JPiWaMfB7DcwwiYkSTzP5SwVAKAvtwDhfbvYRzU6m4EAQdqucc6s50MG7fSiKHU8xX3+jYhcQ==, tarball: https://patch.socket.dev/patch/npm/tar/7.5.2/2acd7eab-5a5b-459b-9166-79aae919e515/719eb8d9-cd1a-4413-a072-85d02a3fa807/tar-7.5.2.tgz}
     engines: {node: '>=18'}
 
   text-decoder@1.2.3:
